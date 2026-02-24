@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compliance Auto PoC</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="panel">
+      <h1>Compliance Auto</h1>
+      <label>Organization <input id="org" type="text"></label>
+      <label>Region
+        <select id="region"><option>US</option><option>EU</option><option>APAC</option></select>
+      </label>
+      <label>Data Class
+        <select id="dataClass"><option>customer</option><option>employee</option><option>financial</option></select>
+      </label>
+      <label>Template
+        <select id="template"><option value="basic">Basic Checklist</option><option value="privacy">Privacy Readiness</option><option value="audit">Audit Prep</option></select>
+      </label>
+      <button id="generate" type="button">Generate Artifact</button>
+      <p id="status" class="status neutral">Ready.</p>
+    </section>
+    <section class="panel">
+      <h2>Generated Output</h2>
+      <pre id="out"></pre>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
